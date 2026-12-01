@@ -1,10 +1,10 @@
 {
   "app": "ir.ghanonmadari.app",
   "channel": "stable",
-  "latestVersion": "4.3.3",
-  "versionCode": 38,
+  "latestVersion": "4.4.0",
+  "versionCode": 39,
   "status": "pending_signed_release",
   "downloadUrl": null,
   "sha256": null,
-  "notes": "بررسی نسخه از طریق manifest عمومی و کنترل SHA-256 فایل APK پیش از نصب اضافه شده است؛ انتشار رسمی پس از امضای پایدار انجام می‌شود."
+  "notes": "نسخه ۴.۴.۰ شامل تنظیمات مدیر، پوسته‌های ظاهری، کنترل اندازه نوشته‌ها، استیکرها، مدیریت نمایش بخش‌ها و آیکون اختصاصی است. انتشار رسمی پس از امضای پایدار و آزمون نصب انجام می‌شود."
 }
