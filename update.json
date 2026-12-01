@@ -1,10 +1,10 @@
 {
   "app": "ir.ghanonmadari.app",
   "channel": "stable",
-  "latestVersion": "4.3.2",
-  "versionCode": 37,
+  "latestVersion": "4.3.3",
+  "versionCode": 38,
   "status": "pending_signed_release",
   "downloadUrl": null,
   "sha256": null,
-  "notes": "نسخه 4.3.2 ساخته شده است، اما تا تکمیل امضای پایدار و انتشار رسمی فایل APK، قابل نصب به‌عنوان به‌روزرسانی نیست."
+  "notes": "بررسی نسخه از طریق manifest عمومی و کنترل SHA-256 فایل APK پیش از نصب اضافه شده است؛ انتشار رسمی پس از امضای پایدار انجام می‌شود."
 }
