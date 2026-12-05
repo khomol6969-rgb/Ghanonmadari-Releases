@@ -1,10 +1,10 @@
 {
   "app": "ir.ghanonmadari.app",
   "channel": "stable",
-  "latestVersion": "4.6.1",
-  "versionCode": 51,
+  "latestVersion": "4.6.2",
+  "versionCode": 52,
   "status": "ready",
-  "downloadUrl": "https://raw.githubusercontent.com/khomol6969-rgb/Ghanonmadari-Releases/main/releases/v4.6.1/ghanonmadari.apk",
-  "sha256": "5d716d49f49875e64527f57c26c9b95f56d99acd7c87eeaf57a415adb8ab6bce",
-  "notes": "نسخه ۴.۶.۱؛ به‌روزرسانی مستقیم از داخل برنامه، انتشار پایدار امضاشده، همگام‌سازی ابری رمزگذاری‌شده و اصلاحات پایداری."
+  "downloadUrl": "https://raw.githubusercontent.com/khomol6969-rgb/Ghanonmadari-Releases/main/releases/v4.6.2/ghanonmadari.apk",
+  "sha256": "7ba21888c65f7db641c4c592ccd7776398b69c1a8e6e58ecfe0b9a624fac5d2e",
+  "notes": "نسخه ۴.۶.۲؛ پشتیبان‌گیری ابری رایگان و رمزگذاری‌شده از طریق Google Drive و اصلاحات پایداری."
 }
